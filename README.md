@@ -1,11 +1,22 @@
-# Surya Prakash K.S.
+<p align="center">
+  <img src="assets/engineering-header.svg" alt="Midnight technical schematic connecting the web interface, API, authentication, data, and event layers" width="100%">
+</p>
 
-**Full-Stack Developer · Java / Spring Boot · React**<br>
-Chennai, India · Immediate joiner · Open to service, product, and startup teams
+<h1 align="center">Surya Prakash K.S.</h1>
+
+<p align="center">
+  <strong>Full-Stack Developer · Java / Spring Boot · React</strong><br>
+  Chennai, India · Immediate joiner · Open to service, product, and startup teams
+</p>
+
+<p align="center">
+  <a href="https://surya-portfolio-eight-kappa.vercel.app/">Portfolio</a> ·
+  <a href="resume/Surya_Prakash_Resume.pdf">Resume</a> ·
+  <a href="https://www.linkedin.com/in/surya-prakash-k-s-25b177242/">LinkedIn</a> ·
+  <a href="mailto:ks.suryaprakash.in@gmail.com">Email</a>
+</p>
 
 I build web applications with Java services, secure APIs, relational data, and React interfaces. My project work covers authentication, authorization, transactional workflows, real-time features, automated tests, and containerized development.
-
-[Portfolio](https://surya-portfolio-eight-kappa.vercel.app/) · [Resume](resume/Surya_Prakash_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/surya-prakash-k-s-25b177242/) · [Email](mailto:ks.suryaprakash.in@gmail.com)
 
 ## Selected work
 
