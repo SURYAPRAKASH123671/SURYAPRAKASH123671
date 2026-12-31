@@ -20,6 +20,13 @@ I build web applications with Java services, secure APIs, relational data, and R
 
 ## Selected work
 
+<p align="center">
+  <a href="https://github.com/SURYAPRAKASH123671/collabboard"><img src="assets/collabboard-project.svg" alt="CollabBoard visual: a multi-column work board connected to live activity" width="32%"></a>
+  <a href="https://github.com/SURYAPRAKASH123671/nexora-ecommerce"><img src="assets/nexora-project.svg" alt="Nexora visual: storefront, checkout, payment, and order lifecycle" width="32%"></a>
+  <a href="https://github.com/SURYAPRAKASH123671/Luxury-car-inventory-platform"><img src="assets/cars15-project.svg" alt="Cars 15 visual: vehicle inventory with comparison, booking, and finance tools" width="32%"></a>
+</p>
+<p align="center"><sub>Original project diagrams · select a panel to open its repository</sub></p>
+
 ### CollabBoard — real-time team collaboration
 
 React and Spring Boot collaboration board with authenticated REST and STOMP WebSocket flows, MySQL persistence, and member-scoped access control.

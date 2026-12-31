@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">Cars 15 project illustration</title>
+  <desc id="desc">A dark technical illustration of a vehicle listing connected to comparison, booking, and finance tools.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#DDE6EF" stroke-opacity=".04"/></pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111923"/><stop offset="1" stop-color="#0E1115"/></linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="20" fill="#0B0B0C"/><rect width="640" height="400" rx="20" fill="url(#grid)"/>
+  <rect x="16" y="16" width="608" height="368" rx="16" fill="none" stroke="#8493A3" stroke-opacity=".2"/>
+  <path d="M32 76H608" stroke="#8493A3" stroke-opacity=".16"/>
+  <text x="36" y="48" fill="#A8F000" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">CARS 15 / INVENTORY + FINANCE</text>
+  <rect x="34" y="98" width="358" height="230" rx="12" fill="url(#panel)" stroke="#6C8092" stroke-opacity=".28"/>
+  <rect x="50" y="114" width="326" height="26" rx="6" fill="#172330"/>
+  <path d="M64 127h64M144 127h42M202 127h72" stroke="#8B9AA8" stroke-opacity=".46" stroke-width="3" stroke-linecap="round"/>
+  <rect x="50" y="153" width="326" height="111" rx="8" fill="#111923" stroke="#8093A7" stroke-opacity=".3"/>
+  <path d="M78 225l20-35c3-5 8-8 14-9l34-5 30-29c5-5 12-8 20-8h54c9 0 17 4 23 11l27 31 27 8c8 2 14 9 14 18v18H78Z" fill="#173650" stroke="#6392B4" stroke-width="2"/>
+  <path d="M158 175l17-18c4-4 8-6 14-6h21v24zm64 0v-24h29c5 0 9 2 13 6l16 18z" fill="#0B0B0C" stroke="#59809C" stroke-width="1.2"/>
+  <circle cx="139" cy="224" r="15" fill="#0B0B0C" stroke="#9BACBA" stroke-width="2"/><circle cx="139" cy="224" r="5" fill="#55728A"/>
+  <circle cx="292" cy="224" r="15" fill="#0B0B0C" stroke="#9BACBA" stroke-width="2"/><circle cx="292" cy="224" r="5" fill="#55728A"/>
+  <g stroke="#D1DCE6" stroke-opacity=".62" stroke-width="2" stroke-linecap="round"><path d="M60 282h75M60 293h43M155 282h65M155 293h49M247 282h73M247 293h45"/></g>
+  <g fill="#A8F000"><circle cx="61" cy="314" r="3"/><circle cx="73" cy="314" r="3"/><circle cx="85" cy="314" r="3"/></g>
+  <rect x="416" y="98" width="190" height="230" rx="12" fill="#101923" stroke="#5A7085" stroke-opacity=".45"/>
+  <text x="436" y="126" fill="#E8EDF2" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Buyer tools</text>
+  <g fill="#111923" stroke="#668099" stroke-opacity=".52"><rect x="436" y="145" width="150" height="42" rx="7"/><rect x="436" y="199" width="150" height="42" rx="7"/><rect x="436" y="253" width="150" height="42" rx="7"/></g>
+  <g fill="#A8F000"><circle cx="451" cy="166" r="3.5"/><circle cx="451" cy="220" r="3.5"/><circle cx="451" cy="274" r="3.5"/></g>
+  <g fill="#D3DDE6" font-family="Inter,Arial,sans-serif" font-size="9" font-weight="600" letter-spacing=".8"><text x="464" y="169">COMPARE</text><text x="464" y="223">TEST DRIVE</text><text x="464" y="277">FINANCE</text></g>
+  <path d="M36 354H604" stroke="#8192A3" stroke-opacity=".16"/>
+  <text x="36" y="374" fill="#AAB8C6" font-family="Inter,Arial,sans-serif" font-size="10" letter-spacing="1.2">CATALOG  /  BOOKINGS  /  CALCULATIONS</text>
+</svg>

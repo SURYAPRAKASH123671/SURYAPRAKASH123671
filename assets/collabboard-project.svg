@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" viewBox="0 0 640 400" role="img" aria-labelledby="title desc">
+  <title id="title">CollabBoard project illustration</title>
+  <desc id="desc">A dark technical illustration of a multi-column collaboration board connected to a live activity stream.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#DDE6EF" stroke-opacity=".04"/></pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111923"/><stop offset="1" stop-color="#0E1115"/></linearGradient>
+  </defs>
+  <rect width="640" height="400" rx="20" fill="#0B0B0C"/><rect width="640" height="400" rx="20" fill="url(#grid)"/>
+  <rect x="16" y="16" width="608" height="368" rx="16" fill="none" stroke="#8493A3" stroke-opacity=".2"/>
+  <path d="M32 76H608" stroke="#8493A3" stroke-opacity=".16"/>
+  <text x="36" y="48" fill="#A8F000" font-family="Inter,Arial,sans-serif" font-size="11" font-weight="600" letter-spacing="2">COLLABBOARD / LIVE WORKFLOW</text>
+  <rect x="34" y="98" width="442" height="230" rx="12" fill="url(#panel)" stroke="#6C8092" stroke-opacity=".28"/>
+  <g font-family="Inter,Arial,sans-serif" font-size="9" fill="#C8D1DB" font-weight="600" letter-spacing=".7">
+    <text x="52" y="123">BACKLOG</text><text x="158" y="123">IN PROGRESS</text><text x="270" y="123">REVIEW</text><text x="382" y="123">DONE</text>
+  </g>
+  <g fill="#111923" stroke="#8093A7" stroke-opacity=".3">
+    <rect x="48" y="138" width="96" height="42" rx="7"/><rect x="48" y="190" width="96" height="42" rx="7"/><rect x="48" y="242" width="96" height="42" rx="7"/>
+    <rect x="154" y="138" width="102" height="42" rx="7"/><rect x="154" y="190" width="102" height="42" rx="7"/><rect x="154" y="242" width="102" height="42" rx="7"/>
+    <rect x="266" y="138" width="102" height="42" rx="7"/><rect x="266" y="190" width="102" height="42" rx="7"/><rect x="266" y="242" width="102" height="42" rx="7"/>
+    <rect x="378" y="138" width="84" height="42" rx="7"/><rect x="378" y="190" width="84" height="42" rx="7"/><rect x="378" y="242" width="84" height="42" rx="7"/>
+  </g>
+  <g stroke="#93A5B7" stroke-opacity=".42" stroke-width="2" stroke-linecap="round">
+    <path d="M59 154h48M59 166h33M165 154h56M165 166h39M277 154h55M277 166h33M389 154h47M389 166h29"/>
+    <path d="M59 206h55M59 218h38M165 206h47M165 218h60M277 206h42M277 218h58M389 206h52M389 218h35"/>
+    <path d="M59 258h50M59 270h39M165 258h55M165 270h42M277 258h46M277 270h60M389 258h49M389 270h32"/>
+  </g>
+  <rect x="490" y="98" width="116" height="230" rx="12" fill="#101923" stroke="#5A7085" stroke-opacity=".45"/>
+  <text x="508" y="124" fill="#E8EDF2" font-family="Inter,Arial,sans-serif" font-size="12" font-weight="600">Activity</text>
+  <g fill="#A8F000"><circle cx="510" cy="150" r="3"/><circle cx="510" cy="183" r="3"/><circle cx="510" cy="216" r="3"/><circle cx="510" cy="249" r="3"/><circle cx="510" cy="282" r="3"/></g>
+  <g stroke="#88A0B5" stroke-opacity=".5" stroke-width="1.2"><path d="M510 153v27M510 186v27M510 219v27M510 252v27"/></g>
+  <g stroke="#D6E1EB" stroke-opacity=".7" stroke-width="2" stroke-linecap="round"><path d="M520 150h61M520 161h42M520 183h53M520 194h34M520 216h61M520 227h39M520 249h52M520 260h41M520 282h57M520 293h32"/></g>
+  <path d="M36 354H604" stroke="#8192A3" stroke-opacity=".16"/>
+  <text x="36" y="374" fill="#AAB8C6" font-family="Inter,Arial,sans-serif" font-size="10" letter-spacing="1.2">REST  /  STOMP  /  PERSISTENT STATE</text>
+</svg>
