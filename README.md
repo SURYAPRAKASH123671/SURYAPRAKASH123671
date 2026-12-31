@@ -1,6 +1,6 @@
 # Surya Prakash K.S.
 
-**Entry-Level Software Engineer | Java Backend & Full-Stack**
+**Software Engineer | Java Backend & Full-Stack**
 
 B.Tech in Information Technology graduate building independent Java/Spring Boot and React projects. Hands-on work includes REST APIs, JWT-based authorization, MySQL persistence, transactional workflows, real-time collaboration, automated tests, Docker, and CI. Seeking entry-level Java backend and junior full-stack software engineering roles.
 
